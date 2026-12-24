@@ -65,7 +65,7 @@
       "context menu",
       "ui"
     ],
-    "DownloadCount": 1211
+    "DownloadCount": 1212
   },
   {
     "Author": "mirage",
@@ -86,7 +86,7 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/exatrines/DTROverlay/main/DTROverlay/Data/plugin-icon.png",
     "ImageUrl": "",
-    "DownloadCount": 560
+    "DownloadCount": 561
   },
   {
     "Author": "mirage",
@@ -216,6 +216,30 @@
       "replay",
       "duty"
     ],
+    "DownloadCount": 0
+  },
+  {
+    "Author": "mirage",
+    "Name": "HPBalanceChecker",
+    "Punchline": "Visualizes HP differences.",
+    "Description": "Visualizes HP differences between enemies in duties.",
+    "InternalName": "HPBalanceChecker",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/HPBalanceChecker",
+    "Tags": [
+      "raid",
+      "ultimate",
+      "hp",
+      "overlay"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/HPBalanceChecker/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/docs/screenshots/hp-balance-bar.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadCount": 0
   }
 ]
