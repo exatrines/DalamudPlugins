@@ -65,7 +65,7 @@
       "context menu",
       "ui"
     ],
-    "DownloadCount": 1212
+    "DownloadCount": 1213
   },
   {
     "Author": "mirage",
@@ -134,6 +134,30 @@
     "DownloadLinkInstall": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadLinkUpdate": "https://github.com/exatrines/Goetia/releases/download/v1.1.2/Goetia.zip",
     "DownloadCount": 162
+  },
+  {
+    "Author": "mirage",
+    "Name": "HPBalanceChecker",
+    "Punchline": "Visualizes HP differences.",
+    "Description": "Visualizes HP differences between enemies in duties.",
+    "InternalName": "HPBalanceChecker",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/HPBalanceChecker",
+    "Tags": [
+      "raid",
+      "ultimate",
+      "hp",
+      "overlay"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/HPBalanceChecker/Data/plugin-icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/docs/screenshots/hero-1280x720.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
+    "DownloadCount": 0
   },
   {
     "Author": "mirage",
@@ -216,30 +240,6 @@
       "replay",
       "duty"
     ],
-    "DownloadCount": 0
-  },
-  {
-    "Author": "mirage",
-    "Name": "HPBalanceChecker",
-    "Punchline": "Visualizes HP differences.",
-    "Description": "Visualizes HP differences between enemies in duties.",
-    "InternalName": "HPBalanceChecker",
-    "AssemblyVersion": "0.1.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "RepoUrl": "https://github.com/exatrines/HPBalanceChecker",
-    "Tags": [
-      "raid",
-      "ultimate",
-      "hp",
-      "overlay"
-    ],
-    "IconUrl": "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/HPBalanceChecker/Data/plugin-icon.png",
-    "ImageUrls": [
-      "https://raw.githubusercontent.com/exatrines/HPBalanceChecker/main/docs/screenshots/hero-1280x720.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
-    "DownloadLinkUpdate": "https://github.com/exatrines/HPBalanceChecker/releases/download/v0.1.0/HPBalanceChecker.zip",
     "DownloadCount": 0
   }
 ]
