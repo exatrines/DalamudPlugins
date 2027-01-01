@@ -241,5 +241,27 @@
       "duty"
     ],
     "DownloadCount": 0
+  },
+  {
+    "Author": "mirage",
+    "Name": "Resonaria",
+    "Punchline": "Mechanic overlays drawn on the field.",
+    "Description": "Draws encounter mechanics on the field with dedicated modules. Toggle skills, colors, hints, and HUD clipping from settings.",
+    "InternalName": "Resonaria",
+    "AssemblyVersion": "0.1.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "RepoUrl": "https://github.com/exatrines/Resonaria",
+    "IconUrl": "https://raw.githubusercontent.com/exatrines/Resonaria/main/Resonaria/Data/plugin-icon.png",
+    "Tags": [
+      "combat",
+      "overlay",
+      "raid",
+      "dungeon",
+      "ultimate"
+    ],
+    "DownloadLinkInstall": "https://github.com/exatrines/Resonaria/releases/download/v0.1.0/Resonaria.zip",
+    "DownloadLinkUpdate": "https://github.com/exatrines/Resonaria/releases/download/v0.1.0/Resonaria.zip",
+    "DownloadCount": 0
   }
 ]
